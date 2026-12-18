@@ -1,4 +1,4 @@
-# ¡Hola! Soy Oscar Cárdenas 👋
+# ¡Hola! Soy Oscar Cardenas
 
 ### Ingeniero de Sistemas | Especialista en Desarrollo de Software
 
